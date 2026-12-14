@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Assets/logo.png" width="520" alt="Rock Band 4 Overdrive">
+</p>
+
 # RB4 Overdrive
 
 A Windows launcher and companion for **Rock Band 4 on shadPS4**.

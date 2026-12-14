@@ -6,6 +6,11 @@
 
 A Windows launcher and companion for **Rock Band 4 on shadPS4**.
 
+> [!NOTE]
+> **Special Thanks to LysiX & MiloHax**
+>
+> A huge, heartfelt thank you to **LysiX / MiloHax** for creating **RB4DX**, bringing years of extra fun and life to Rock Band 4 on consoles, and maintaining the PS4 **shadPS4** optimized fork. **RB4DX** was a huge inspiration for this project.
+
 > **Project preview.** This repository has no source code or release yet. The launcher and its companion tools are being prepared and tested before publication.
 
 ## In development

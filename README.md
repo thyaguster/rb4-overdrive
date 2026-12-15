@@ -49,3 +49,7 @@ A tested download will be added when it is ready. There is no RB4 Overdrive rele
 ![Game and Emulator Settings](docs/screenshots/settings.png)
 
 RB4 Overdrive is an independent community project. It does not provide Rock Band 4, firmware, keys, or copyrighted game content; users supply their own lawful game files. It is not affiliated with Harmonix, Sony, or shadPS4.
+
+---
+
+**Qui temporibus non mutatur, a temporibus superatur.**

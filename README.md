@@ -15,6 +15,18 @@ A Windows launcher and companion for **Rock Band 4 on shadPS4**. Start a favorit
 > [!NOTE]
 > **Alpha preview** · The source and builds are still private. The first public download will appear under [Releases](https://github.com/thyaguster/rb4-overdrive/releases). Join [Parsectagon](https://discord.gg/a84pBw2Ff) to follow development.
 
+## In the game
+
+![Guitar gameplay with the band on stage and notes approaching the fret buttons](docs/screenshots/gameplay.png)
+
+| Score Duel | Custom fret buttons and notes |
+| --- | --- |
+| [![Two local players playing the same chart side by side](docs/screenshots/game-duel.png)](docs/screenshots/game-duel.png) | [![Guitar gameplay with brick-shaped notes and matching fret buttons](docs/screenshots/game-bricks.png)](docs/screenshots/game-bricks.png) |
+| **Custom highway** | **Change looks while paused** |
+| [![An Overdrive design scrolling under the notes during a song](docs/screenshots/game-highway.png)](docs/screenshots/game-highway.png) | [![In-game pause menu showing Choose a Look and Display Options](docs/screenshots/game-pause.png)](docs/screenshots/game-pause.png) |
+
+## Launcher
+
 ![Overdrive home screen with Quick Play, Score Duel, Library and the last session's performance](docs/screenshots/launcher.png)
 
 ## Quick Play and Score Duel

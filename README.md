@@ -19,11 +19,9 @@ A Windows launcher and companion for **Rock Band 4 on shadPS4**. Start a favorit
 
 ![Guitar gameplay with the band on stage and notes approaching the fret buttons](docs/screenshots/gameplay.png)
 
-| Score Duel | Custom fret buttons and notes |
+| Brick highway, frets and notes | Change looks while paused |
 | --- | --- |
-| [![Two local players playing the same chart side by side](docs/screenshots/game-duel.png)](docs/screenshots/game-duel.png) | [![Guitar gameplay with brick-shaped notes and matching fret buttons](docs/screenshots/game-bricks.png)](docs/screenshots/game-bricks.png) |
-| **Custom highway** | **Change looks while paused** |
-| [![An Overdrive design scrolling under the notes during a song](docs/screenshots/game-highway.png)](docs/screenshots/game-highway.png) | [![In-game pause menu showing Choose a Look and Display Options](docs/screenshots/game-pause.png)](docs/screenshots/game-pause.png) |
+| [![Brick notes and fret buttons during Mediterranean Sundance and Entre dos Aguas](docs/screenshots/brick-gameplay.png)](docs/screenshots/brick-gameplay.png) | [![In-game pause menu showing Choose a Look and Display Options](docs/screenshots/game-pause.png)](docs/screenshots/game-pause.png) |
 
 ## Launcher
 
